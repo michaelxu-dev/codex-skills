@@ -1,0 +1,3 @@
+interface:
+  display_name: "Apple TestFlight"
+  short_description: "Build iOS apps, upload to TestFlight and track builds"

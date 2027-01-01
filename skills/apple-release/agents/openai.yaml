@@ -1,0 +1,3 @@
+interface:
+  display_name: "Apple Release"
+  short_description: "Prepare an App Store draft and stop before review"
